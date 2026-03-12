@@ -1,3 +1,4 @@
+[![Board Status](https://dev.azure.com/cht-tl-poc/9c1c0196-9aa5-4df0-88a4-5e9e48f7ed6f/c985e7df-8c8a-4818-aea4-cc9c9bb4c5a4/_apis/work/boardbadge/1274dc55-cbf6-4e55-b172-e674f99ed2f3)](https://dev.azure.com/cht-tl-poc/9c1c0196-9aa5-4df0-88a4-5e9e48f7ed6f/_boards/board/t/c985e7df-8c8a-4818-aea4-cc9c9bb4c5a4/Microsoft.RequirementCategory)
 Advanced Android
 ================
 
